@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.merlmenu.online"><img src="https://img.shields.io/badge/MERLMENU-090A1A?style=for-the-badge&logo=googlechrome&logoColor=10B981" alt="MerlMenu" /></a>
   <a href="mailto:mengyi.yoeng34@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090A1A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email" /></a>
   <a href="https://mengyi-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-090A1A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
   <a href="https://codepen.io/mengyi_yoeng"><img src="https://img.shields.io/badge/CODEPEN-090A1A?style=for-the-badge&logo=codepen&logoColor=A855F7" alt="CodePen" /></a>
@@ -43,6 +44,37 @@
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mengyi-dev&layout=donut&theme=radical&hide_border=true" height="220" alt="Top Languages Donut" />
 </p>
+
+---
+
+<h3 align="center">🌐 FEATURED LIVE PRODUCTS</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🍽️ <a href="https://www.merlmenu.online">MerlMenu</a> · ម៉ឺនុយឌីជីថល</h4>
+      <p>
+        Digital QR Menu platform for cafés, restaurants, and local businesses in Cambodia — manage menus from one dashboard and let customers scan &amp; order instantly from their phones.
+      </p>
+      <p>
+        <a href="https://www.merlmenu.online"><img src="https://img.shields.io/badge/VISIT%20WEBSITE-merlmenu.online-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit MerlMenu Website" /></a>
+      </p>
+      <p>
+        🔗 Direct link: <a href="https://www.merlmenu.online"><b>https://www.merlmenu.online</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>♟️ <a href="https://mengyi-dev.github.io/game-made-by-ai/">Game Made by AI Arcade</a></h4>
+      <p>
+        Playable zero-install browser game hub built through AI-assisted workflows, featuring <b>Angkor Wizard's Chess (ចត្រង្គអង្គរ)</b> in 3D Three.js WebGL with procedural Tone.js audio.
+      </p>
+      <p>
+        <a href="https://mengyi-dev.github.io/game-made-by-ai/"><img src="https://img.shields.io/badge/PLAY-Live%20Arcade-06B6D4?style=flat-square&logo=githubpages&logoColor=white" alt="Play Live Arcade" /></a>
+        <img src="https://img.shields.io/badge/WebGL-Three.js-090A1A?style=flat-square" alt="WebGL Three.js" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
