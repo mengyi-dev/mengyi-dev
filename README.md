@@ -1,49 +1,74 @@
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Mengyi
-</h1>
+<!-- Style 04: Cyberpunk Neon & Animated Wave Showcase -->
 
 <p align="center">
-  <a href="mailto:mengyi.yoeng34@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090A1A,45:6D28D9,100:06B6D4&height=210&section=header&text=MENGYI%20DEV&fontSize=54&fontColor=F8FAFC&fontAlignY=42&desc=FRONTEND%20ENGINEER%20%E2%9A%A1%20AI%20WORKFLOWS%20%E2%9A%A1%20BUILDER&descSize=16&descAlignY=66&animation=twinkling" width="100%" alt="Cyberpunk Header" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=680&lines=CRAFTING+VUE+%26+NUXT+EXPERIENCES;ENGINEERING+FRONTEND+%2B+AI+APPS;LLM+WORKFLOWS+%26+PROMPT+ENGINEERING;BUILDING+FROM+PHNOM+PENH+%28UTC%2B7%29" alt="Neon Typing Banner" />
+</p>
+
+<p align="center">
+  <a href="mailto:mengyi.yoeng34@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090A1A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email" /></a>
+  <a href="https://mengyi-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-090A1A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
+  <a href="https://codepen.io/mengyi_yoeng"><img src="https://img.shields.io/badge/CODEPEN-090A1A?style=for-the-badge&logo=codepen&logoColor=A855F7" alt="CodePen" /></a>
+  <a href="https://dev.to/mengyi_yoeng"><img src="https://img.shields.io/badge/DEV.TO-090A1A?style=for-the-badge&logo=devdotto&logoColor=22D3EE" alt="Dev.to" /></a>
+  <a href="https://www.buymeacoffee.com/mengyi"><img src="https://img.shields.io/badge/SUPPORT-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee" /></a>
 </p>
 
 ---
 
-### 👨‍💻 What I Do
+<h3 align="center">⚡ WEAPONIZED TECH STACK ⚡</h3>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer+⚡;Vue.js+%26+Nuxt.js+Enthusiast+💻;Exploring+AI+and+Machine+Learning+🤖;Lifelong+Learner+%F0%9F%93%9A;Future+Content+Creator+%F0%9F%8E%A5" alt="Typing SVG" />
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,ts,js,nextjs,react,tailwind&theme=dark" alt="Frontend Stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=html,css,python,git,github,vscode,figma&theme=dark" alt="Tools and Scripting" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/AI%20Agents-090A1A?style=flat-square&logo=anthropic&logoColor=22D3EE" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/LLM%20Workflows-090A1A?style=flat-square&logo=googlegemini&logoColor=A855F7" alt="LLM Workflows" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-090A1A?style=flat-square&logo=probot&logoColor=F43F5E" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Google%20Colab-090A1A?style=flat-square&logo=googlecolab&logoColor=F59E0B" alt="Google Colab" />
 </p>
 
 ---
 
-### 🛠️ Tech Arsenal
+<h3 align="center">🚀 LIVE TELEMETRY</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxt,js,ts,html,css,tailwind,python,nextjs,git,github,vscode,figma&theme=light" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=mengyi-dev&show_icons=true&theme=radical&hide_border=true" height="170" alt="GitHub Stats Radical" />
+  <img src="https://streak-stats.demolab.com?user=mengyi-dev&theme=radical&hide_border=true" height="170" alt="Streak Stats Radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mengyi-dev&layout=donut&theme=radical&hide_border=true" height="220" alt="Top Languages Donut" />
 </p>
 
 ---
 
-### 🚀 Current Focus
+<h3 align="center">🎮 FEATURED REPOSITORIES</h3>
+
 <p align="center">
-  🌱 Growing skills in **AI & ML** <br>
-  🔭 Building **Frontend + AI projects** <br>
-  🎥 Preparing to create **tech content** soon
+  <a href="https://github.com/mengyi-dev/game-made-by-ai">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=game-made-by-ai&theme=radical" alt="game-made-by-ai" />
+  </a>
+  <a href="https://github.com/mengyi-dev/Yi-Pro-Zoom-Screen-Recorder">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=Yi-Pro-Zoom-Screen-Recorder&theme=radical" alt="Yi-Pro-Zoom-Screen-Recorder" />
+  </a>
+  <a href="https://github.com/mengyi-dev/Liquid-Glass-Effect">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=Liquid-Glass-Effect&theme=radical" alt="Liquid-Glass-Effect" />
+  </a>
+  <a href="https://github.com/mengyi-dev/rive-animation-web">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=rive-animation-web&theme=radical" alt="rive-animation-web" />
+  </a>
 </p>
 
----
-
-### 📊 GitHub at a Glance
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mengyi-dev&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mengyi-dev&theme=tokyonight" height="160" />
+  <a href="https://www.buymeacoffee.com/mengyi">
+    <img src="https://img.buymeacoffee.com/button-api/?text=Fuel+the+next+build&emoji=%E2%9A%A1&slug=mengyi&button_colour=FFDD00&font_colour=000000&font_family=Lato&outline_colour=000000&coffee_colour=ffffff" height="44" alt="Buy Me a Coffee" />
+  </a>
 </p>
 
----
-
-### ✨ Fun Side
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:090A1A&height=100&section=footer" width="100%" alt="Cyberpunk Footer" />
 </p>
-
-<a href="https://www.buymeacoffee.com/mengyi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=mengyi&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
