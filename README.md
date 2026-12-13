@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.merlmenu.online"><img src="https://img.shields.io/badge/MERLMENU-090A1A?style=for-the-badge&logo=googlechrome&logoColor=10B981" alt="MerlMenu" /></a>
+  <a href="https://angkor-key-quest.vercel.app"><img src="https://img.shields.io/badge/YI%20TYPING%20PRO-090A1A?style=for-the-badge&logo=vercel&logoColor=F59E0B" alt="Angkor Key Quest · Yi Typing Pro" /></a>
   <a href="mailto:mengyi.yoeng34@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090A1A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email" /></a>
   <a href="https://mengyi-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-090A1A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
   <a href="https://codepen.io/mengyi_yoeng"><img src="https://img.shields.io/badge/CODEPEN-090A1A?style=for-the-badge&logo=codepen&logoColor=A855F7" alt="CodePen" /></a>
@@ -74,6 +75,19 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>⌨️ <a href="https://angkor-key-quest.vercel.app">Angkor Key Quest · Yi Typing Pro</a> · អក្សរលឿនអង្គរ</h4>
+      <p>
+        Original Cambodian 8-bit pixel-art typing adventure &amp; proctored certification web app — featuring 8 unlockable hero skins, 10 pixel playgrounds, full <b>English &amp; Khmer Unicode NiDA</b> typing, and anti-cheat <b>Official Exams</b> powered by <b>Neon PostgreSQL</b> with HMAC-signed scannable <b>QR Certificates</b>.
+      </p>
+      <p>
+        <a href="https://angkor-key-quest.vercel.app"><img src="https://img.shields.io/badge/PLAY%20LIVE-angkor--key--quest.vercel.app-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Angkor Key Quest Live" /></a>
+        <a href="https://angkor-key-quest.vercel.app/verify/AKQ-C6B0-8208-BFC6"><img src="https://img.shields.io/badge/LIVE%20QR%20VERIFY-Demo%20Cert-D97706?style=for-the-badge&logo=qrcode&logoColor=white" alt="Live QR Verification Demo" /></a>
+        <a href="https://github.com/mengyi-dev/yi-typing-pro"><img src="https://img.shields.io/badge/SOURCE-yi--typing--pro-090A1A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Yi Typing Pro Source Code" /></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -81,6 +95,9 @@
 <h3 align="center">🎮 FEATURED REPOSITORIES</h3>
 
 <p align="center">
+  <a href="https://github.com/mengyi-dev/yi-typing-pro">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=yi-typing-pro&theme=radical" alt="yi-typing-pro" />
+  </a>
   <a href="https://github.com/mengyi-dev/game-made-by-ai">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mengyi-dev&repo=game-made-by-ai&theme=radical" alt="game-made-by-ai" />
   </a>
