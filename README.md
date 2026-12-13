@@ -78,6 +78,12 @@
   <tr>
     <td colspan="2" valign="top">
       <h4>⌨️ <a href="https://angkor-key-quest.vercel.app">Angkor Key Quest · Yi Typing Pro</a> · អក្សរលឿនអង្គរ</h4>
+      <p align="center">
+        <a href="https://angkor-key-quest.vercel.app">
+          <img src="https://raw.githubusercontent.com/mengyi-dev/yi-typing-pro/main/docs/demos/01-adventure-gameplay.gif" width="49%" alt="Angkor Key Quest Adventure Gameplay" />
+          <img src="https://raw.githubusercontent.com/mengyi-dev/yi-typing-pro/main/docs/demos/02-khmer-boss-battle.gif" width="49%" alt="Khmer Unicode NiDA Boss Battle" />
+        </a>
+      </p>
       <p>
         Original Cambodian 8-bit pixel-art typing adventure &amp; proctored certification web app — featuring 8 unlockable hero skins, 10 pixel playgrounds, full <b>English &amp; Khmer Unicode NiDA</b> typing, and anti-cheat <b>Official Exams</b> powered by <b>Neon PostgreSQL</b> with HMAC-signed scannable <b>QR Certificates</b>.
       </p>
